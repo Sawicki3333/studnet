@@ -1,0 +1,142 @@
+{
+  "version": "v25",
+  "date": "2026-11-12",
+  "announce": true,
+  "highlights": [
+    {
+      "ic": "▶️",
+      "bg": "#ffe4e6",
+      "t": "Filmy w postach",
+      "d": "Wklej link z YouTube, TikToka albo Instagrama – film obejrzysz od razu w poście.",
+      "t_en": "Videos in posts",
+      "d_en": "Paste a YouTube, TikTok or Instagram link – watch it right in the post."
+    },
+    {
+      "ic": "🔗",
+      "bg": "#e8efff",
+      "t": "Krótkie linki",
+      "d": "Udostępnij post linkiem studnet.com.pl/p/… – krótko i czytelnie.",
+      "t_en": "Short links",
+      "d_en": "Share a post with a short studnet.com.pl/p/… link."
+    },
+    {
+      "ic": "🙋",
+      "bg": "#e9f8ef",
+      "t": "Nie studiujesz? Też wbijaj",
+      "d": "Przy zakładaniu konta jest opcja „Nie jestem studentem”.",
+      "t_en": "Not a student? Join anyway",
+      "d_en": "There is a new “I’m not a student” option when signing up."
+    }
+  ],
+  "sections": [
+    {
+      "name": "✨ Nowe",
+      "name_en": "✨ New",
+      "items": [
+        [
+          "Filmy z YouTube, TikToka i Instagrama odtwarzają się w poście",
+          "YouTube, TikTok and Instagram videos play right in the post"
+        ],
+        [
+          "Krótkie linki do postów: studnet.com.pl/p/…",
+          "Short post links: studnet.com.pl/p/…"
+        ],
+        [
+          "Linki w postach są klikalne",
+          "Links in posts are clickable"
+        ],
+        [
+          "Rejestracja: opcja „Nie jestem studentem”",
+          "Sign-up: “I’m not a student” option"
+        ]
+      ]
+    },
+    {
+      "name": "🎨 Wygląd",
+      "name_en": "🎨 Look",
+      "items": [
+        [
+          "Odznaki: Starosta zielony, Top tygodnia czerwony, OG złoty – z opisem po najechaniu",
+          "Badges: green Year rep, red Top of the week, gold OG – with descriptions on hover"
+        ]
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "v24",
+      "date": "2026-11-12",
+      "sections": [
+        {
+          "name": "✨ Nowe",
+          "items": [
+            "Link do posta otworzy każdy – także bez konta (widać post i najpopularniejszy komentarz)",
+            "„Ludzie, których możesz kojarzyć” – co odświeżenie inne osoby, ↻ pokazuje kolejne",
+            "Przesuwanie między „Dla Ciebie” i „Obserwowani” jedzie za palcem",
+            "Pociągnij w dół – cała lista zjeżdża i płynnie wraca",
+            "Menu ••• pod postem: Obserwuj, Aktywność wpisu, Nie interesuje mnie"
+          ]
+        },
+        {
+          "name": "🤝 Studnet ↔ Discord",
+          "items": [
+            "Odpowiedź w wątku #szukam-pomocy trafia do autora w Studnecie",
+            "Pomysły z #pomysły widzimy w panelu – status zobaczysz w wątku"
+          ]
+        },
+        {
+          "name": "🛡️ Bezpieczniej",
+          "items": [
+            "Zaproponuj sprostowanie pod postem, który wprowadza w błąd",
+            "StudBot pilnuje porządku też na stronie – decyzje zawsze podejmuje moderacja"
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v23",
+      "date": "2026-11-12",
+      "sections": [
+        {
+          "name": "✨ Nowe",
+          "items": [
+            "Przesuwanie między „Dla Ciebie” i „Obserwowani” jedzie za palcem",
+            "Pociągnij w dół – cała lista zjeżdża i płynnie wraca",
+            "Menu ••• pod postem: Obserwuj, Aktywność wpisu, Nie interesuje mnie",
+            "Okienko „Co nowego” po każdej aktualizacji"
+          ]
+        },
+        {
+          "name": "🤝 Studnet ↔ Discord",
+          "items": [
+            "Odpowiedź w wątku #szukam-pomocy trafia do autora w Studnecie",
+            "Pomysły z #pomysły widzimy w panelu – status zobaczysz w wątku",
+            "/profil na Discordzie pokazuje też odznakę starosty i top tygodnia"
+          ]
+        },
+        {
+          "name": "🛡️ Bezpieczniej",
+          "items": [
+            "Zaproponuj sprostowanie pod postem, który wprowadza w błąd",
+            "StudBot pilnuje porządku też na stronie – decyzje zawsze podejmuje moderacja"
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v22",
+      "date": "2026-11-12",
+      "sections": [
+        {
+          "name": "✨ Nowe",
+          "items": [
+            "Menu ••• pod postem jak w dużych aplikacjach",
+            "Zaproponuj sprostowanie do posta",
+            "„Nie interesuje mnie” – post znika z Twojego feedu",
+            "Aktywność wpisu: kto zaliczył, wyświetlenia, odpowiedzi"
+          ]
+        }
+      ]
+    }
+  ]
+}

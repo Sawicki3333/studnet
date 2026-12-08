@@ -1,0 +1,4 @@
+# Cloudflare Pages: podstrony aplikacji (/app/post/ID, /app/groups/c …) to ten sam plik app.html.
+# /app, /regulamin i /prywatnosc Cloudflare obsługuje sam (czyste adresy bez .html).
+/p/*    /app  200
+/app/*  /app  200
